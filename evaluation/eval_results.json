@@ -1,0 +1,34 @@
+{
+  "n": 20,
+  "per_field": {
+    "claim_status": {
+      "correct": 15,
+      "accuracy": 0.75
+    },
+    "issue_type": {
+      "correct": 7,
+      "accuracy": 0.35
+    },
+    "object_part": {
+      "correct": 15,
+      "accuracy": 0.75
+    },
+    "severity": {
+      "correct": 6,
+      "accuracy": 0.3
+    },
+    "evidence_standard_met": {
+      "correct": 18,
+      "accuracy": 0.9
+    },
+    "valid_image": {
+      "correct": 18,
+      "accuracy": 0.9
+    }
+  },
+  "overall_accuracy": 0.658,
+  "strategy": "gemini-2.0-flash",
+  "elapsed_seconds": 140.4,
+  "avg_latency_per_call": 7.02,
+  "total_calls": 20
+}
