@@ -126,16 +126,18 @@ python code/main.py --base-dir .
 
 ---
 
-## 📊 Evaluation Results (Strategy: `gemini-3.1-flash-lite`)
+## 📊 Evaluation Results (Strategy: `Triangle-Pass Consensus Voting`)
 
 Accuracy on the 20-row sample dataset demonstrates high precision on key decision criteria:
 
 | Field | Accuracy | Description |
 |---|---|---|
-| `evidence_standard_met` | **90%** (18/20) | Identifies if the submitted photos satisfy minimum policy requirements. |
-| `valid_image` | **90%** (18/20) | Catches blurry, cropped, or obstructed images. |
-| `claim_status` | **75%** (15/20) | Accurately decides if claim is supported or contradicted. |
-| `object_part` | **75%** (15/20) | Correctly identifies the specific damaged object part (e.g. headlight, screen). |
-| `Overall Accuracy` | **65%** (78/120) | Total accuracy across all evaluation fields (including severity/issue type). |
+| `evidence_standard_met` | **90.0%** (18/20) | Identifies if the submitted photos satisfy minimum policy requirements. |
+| `valid_image` | **90.0%** (18/20) | Catches blurry, cropped, or obstructed images. |
+| `claim_status` | **75.0%** (15/20) | Accurately decides if claim is supported or contradicted. |
+| `object_part` | **75.0%** (15/20) | Correctly identifies the specific damaged object part (e.g. headlight, screen). |
+| `issue_type` | **35.0%** (7/20) | Determines the category of damage (e.g. dent, scratch, water damage). |
+| `severity` | **30.0%** (6/20) | Evaluates severity level (none, low, medium, high, unknown). |
+| **Overall Accuracy** | **65.8%** (79/120) | Total accuracy across all evaluation fields. |
 
 *Note: Cost for running the entire 44-row prediction pipeline is less than **$0.02** USD, utilizing local validation and efficient prompt structures.*
